@@ -56,5 +56,9 @@ The script evaluates the measures for graphs of various sizes and exports the re
 5. Plots will be generated as PDF files in the working directory.
 
 
+## Citation
 
+If you use these implementations or analyses, please cite:
+
+Saberi M, Samin A. (2025). Evaluating global measures of network centralization: axiomatic and numerical assessments.
 
