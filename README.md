@@ -32,13 +32,13 @@ Analysis of centralization measures on **canonical graph families**:
 - Ring graphs  
 - Complete graphs  
 
-The script evaluates all measures for graphs of size `n = 2` to `100` and exports the results as **PDF plots** (`centralization_analysis.pdf`).  
+The script evaluates all measures for graphs of various sizes and exports the results as **PDF plots** (`centralization_analysis.pdf`).  
 
 ---
 
 ### 3. `centralization_analysis_perturbed.R`  
 Analysis of centralization measures on **perturbed graphs**, where a single edge is rewired in star, ring, and complete graphs.  
-The script evaluates the measures for `n = 4` to `100` and exports the results as **PDF plots** (`centralization_analysis_perturbed.pdf`).  
+The script evaluates the measures for graphs of various sizes and exports the results as **PDF plots** (`centralization_analysis_perturbed.pdf`).  
 
 ---
 
@@ -48,3 +48,13 @@ The script evaluates the measures for `n = 4` to `100` and exports the results a
 2. Install required packages if not already installed:  
    ```R
    install.packages(c("igraph", "ggplot2", "dplyr"))
+3. Source the core functions:
+   source("centralization_measures.R")
+4. Run one of the analysis scripts:  
+   source("centralization_analysis.R")
+   source("centralization_analysis_perturbed.R")
+5. Plots will be generated as PDF files in the working directory.
+
+
+
+
